@@ -45,7 +45,7 @@
   {
     "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/DiziBox.cs3",
     "status": 1,
-    "version": 4,
+    "version": 5,
     "name": "DiziBox",
     "internalName": "DiziBox",
     "authors": [
@@ -53,7 +53,7 @@
       "onursanli"
     ],
     "description": "DiziBox - Yabancı dizi izle (Türkçe altyazılı/dublaj).",
-    "fileSize": 21563,
+    "fileSize": 22190,
     "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
     "language": "tr",
     "tvTypes": [
@@ -61,7 +61,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizibox.live&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-926d3d7fec81cc083a1030fe716c5e5b7e743bb417e189f93f57e6d5a41ee5a2"
+    "fileHash": "sha256-4347b66c75d8db97a88c46c74d7d816fa9cd430e4c83dc735d47ce43bc0bac2b"
   },
   {
     "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/OpenAnime.cs3",
