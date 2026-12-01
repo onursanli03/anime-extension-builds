@@ -2,7 +2,7 @@
   {
     "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/AnimeciX.cs3",
     "status": 1,
-    "version": 14,
+    "version": 15,
     "name": "AnimeciX",
     "internalName": "AnimeciX",
     "authors": [
@@ -10,7 +10,7 @@
       "onursanli"
     ],
     "description": "AnimeciX - Türkçe anime izleme platformu.",
-    "fileSize": 31600,
+    "fileSize": 30439,
     "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
     "language": "tr",
     "tvTypes": [
@@ -18,7 +18,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animecix.net&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-3b67bb853bcaa66c2a07d4d35a6e1d6f181d617107232ddfdcf25b0dbfc3416d"
+    "fileHash": "sha256-54874a16c38ff49de6f6dbbf3ce778e6b66bb8628514f090108e0591fa134882"
   },
   {
     "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/Anizium.cs3",
