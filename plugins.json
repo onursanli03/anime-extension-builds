@@ -1,5 +1,26 @@
 [
   {
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/AnimeciX.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "AnimeciX",
+    "internalName": "AnimeciX",
+    "authors": [
+      "keyiflerolsun",
+      "onursanli"
+    ],
+    "description": "AnimeciX - Türkçe anime izleme platformu.",
+    "fileSize": 23485,
+    "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
+    "language": "tr",
+    "tvTypes": [
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animecix.net&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-f9f41df0c1fff37b9b0aa8e3b439fc2d89010fd614a9358c840ec57a5fdeb0ad"
+  },
+  {
     "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/Anizium.cs3",
     "status": 1,
     "version": 2,
@@ -20,5 +41,26 @@
     "iconUrl": "https://anizium.co/assets/images/favicon.png",
     "apiVersion": 1,
     "fileHash": "sha256-8b2591604d4133fcdd1583d8dbc64a312cc2c27958e87b9a240d16cd354aa0c6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/OpenAnime.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "OpenAnime",
+    "internalName": "OpenAnime",
+    "authors": [
+      "UmayTrade",
+      "onursanli"
+    ],
+    "description": "OpenAnime - Açık kaynak anime platformu (openani.me).",
+    "fileSize": 33204,
+    "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
+    "language": "tr",
+    "tvTypes": [
+      "Anime"
+    ],
+    "iconUrl": "https://openani.me/favicon512.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d9c49eac46ecb56b5fd59492f90e63f30d43b5a5532b6850fac3a2425a803b04"
   }
 ]
