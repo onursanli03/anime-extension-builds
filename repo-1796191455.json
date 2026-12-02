@@ -1,8 +1,0 @@
-{
-  "name": "Anizium Reposu",
-  "description": "Anizium 4K & Türkçe Dublaj Anime eklentisi",
-  "manifestVersion": 1,
-  "pluginLists": [
-    "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/plugins-1796191455.json"
-  ]
-}

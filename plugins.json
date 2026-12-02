@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/AnimeciX.cs3?v=54874a16c3",
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/AnimeciX.cs3",
     "status": 1,
     "version": 15,
     "name": "AnimeciX",
@@ -21,7 +21,7 @@
     "fileHash": "sha256-54874a16c38ff49de6f6dbbf3ce778e6b66bb8628514f090108e0591fa134882"
   },
   {
-    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/Anizium.cs3?v=8b2591604d",
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/Anizium.cs3",
     "status": 1,
     "version": 2,
     "name": "Anizium",
@@ -43,9 +43,9 @@
     "fileHash": "sha256-8b2591604d4133fcdd1583d8dbc64a312cc2c27958e87b9a240d16cd354aa0c6"
   },
   {
-    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/DiziBox-5ef5d668a4.cs3",
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/DiziBox-26d2a1cf56.cs3",
     "status": 1,
-    "version": 15,
+    "version": 16,
     "name": "DiziBox",
     "internalName": "DiziBox",
     "authors": [
@@ -53,7 +53,7 @@
       "onursanli"
     ],
     "description": "DiziBox - Yabancı dizi izle (Türkçe altyazılı/dublaj).",
-    "fileSize": 27018,
+    "fileSize": 31230,
     "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
     "language": "tr",
     "tvTypes": [
@@ -61,10 +61,10 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizibox.live&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-5ef5d668a425998af13264420eb424495b79c53d76cceed97c31a555cbbe1278"
+    "fileHash": "sha256-26d2a1cf5643e4d70c12d7c56ce303cd47332509385a821de8b7fee51cea9de4"
   },
   {
-    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/OpenAnime.cs3?v=d81e8892d2",
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/OpenAnime.cs3",
     "status": 1,
     "version": 2,
     "name": "OpenAnime",
