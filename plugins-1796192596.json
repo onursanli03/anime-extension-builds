@@ -85,9 +85,9 @@
     "fileHash": "sha256-d81e8892d2073cfe5ed74e9e8074c5ab5d1cfda71fe0e9f7d07b3719f0716c5a"
   },
   {
-    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/FilmMakinesi-e903fd97b9.cs3",
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/FilmMakinesi-2e04a2c296.cs3",
     "status": 1,
-    "version": 9,
+    "version": 10,
     "name": "FilmMakinesi",
     "internalName": "FilmMakinesi",
     "authors": [
@@ -95,7 +95,7 @@
       "usdogu"
     ],
     "description": "Film Makinesi — en güncel HD filmler.",
-    "fileSize": 15457,
+    "fileSize": 15815,
     "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
     "language": "tr",
     "tvTypes": [
@@ -103,12 +103,12 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-e903fd97b9fd4a7d3c5750e181300492b97ea744b1a02b7770edf7f69f5fa8d7"
+    "fileHash": "sha256-2e04a2c2963ba880333d4e789e4617b6ef2b14baf5b5422813999207e82b9b67"
   },
   {
-    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/HDFilmCehennemi-faaad87b4e.cs3",
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/HDFilmCehennemi-f758d7f045.cs3",
     "status": 1,
-    "version": 24,
+    "version": 25,
     "name": "HDFilmCehennemi",
     "internalName": "HDFilmCehennemi",
     "authors": [
@@ -116,7 +116,7 @@
       "keyiflerolsun"
     ],
     "description": "Türkiye'nin en hızlı hd film izleme sitesi.",
-    "fileSize": 23309,
+    "fileSize": 23730,
     "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
     "language": "tr",
     "tvTypes": [
@@ -125,6 +125,6 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-faaad87b4efc7871d8f9de55ce199f8bb1ae209da73a8896685a832b2f20a7e6"
+    "fileHash": "sha256-f758d7f0456d077af5878d5139bbee021896984670151f7276036c5180474bb3"
   }
 ]
