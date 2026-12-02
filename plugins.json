@@ -83,5 +83,48 @@
     "iconUrl": "https://openani.me/favicon512.png",
     "apiVersion": 1,
     "fileHash": "sha256-d81e8892d2073cfe5ed74e9e8074c5ab5d1cfda71fe0e9f7d07b3719f0716c5a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/FilmMakinesi-b86141bb43.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "FilmMakinesi",
+    "internalName": "FilmMakinesi",
+    "authors": [
+      "keyiflerolsun",
+      "usdogu"
+    ],
+    "description": "Film Makinesi — en güncel HD filmler.",
+    "fileSize": 15456,
+    "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
+    "language": "tr",
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.de&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-b86141bb438d694ec59e8fd3ef01f23c4dc892a066bdd31c46d014b07c76527e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/HDFilmCehennemi-a2fd786b9f.cs3",
+    "status": 1,
+    "version": 18,
+    "name": "HDFilmCehennemi",
+    "internalName": "HDFilmCehennemi",
+    "authors": [
+      "hexated",
+      "keyiflerolsun"
+    ],
+    "description": "Türkiye'nin en hızlı hd film izleme sitesi.",
+    "fileSize": 22772,
+    "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-a2fd786b9f8b5ebbc93a4584f73763b75eea5e7d803a10aa1326235d731f853c"
   }
 ]
