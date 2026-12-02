@@ -85,9 +85,9 @@
     "fileHash": "sha256-d81e8892d2073cfe5ed74e9e8074c5ab5d1cfda71fe0e9f7d07b3719f0716c5a"
   },
   {
-    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/NetMirror-d984533e2e.cs3",
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/NetMirror-52819357dd.cs3",
     "status": 1,
-    "version": 4,
+    "version": 5,
     "name": "NetMirror",
     "internalName": "NetMirror",
     "authors": [
@@ -96,7 +96,7 @@
       "onursanli"
     ],
     "description": "NetMirror — Netflix, Prime Video, Disney+/Hotstar ve diğer OTT içerikleri (çoklu dil/altyazı).",
-    "fileSize": 47350,
+    "fileSize": 47998,
     "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
     "language": "tr",
     "tvTypes": [
@@ -105,6 +105,6 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Sushan64/NetMirror-Extension/refs/heads/master/Netmirror/logo.jpeg",
     "apiVersion": 1,
-    "fileHash": "sha256-d984533e2e5e4fd267426838d8c2e2281a0def9785a306ed71b7108824d484e5"
+    "fileHash": "sha256-52819357dd2858a979d02bdfe82ba46dab53066bc4fa737c8a349a1f2d62e95f"
   }
 ]
