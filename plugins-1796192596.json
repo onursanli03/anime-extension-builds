@@ -83,28 +83,5 @@
     "iconUrl": "https://openani.me/favicon512.png",
     "apiVersion": 1,
     "fileHash": "sha256-d81e8892d2073cfe5ed74e9e8074c5ab5d1cfda71fe0e9f7d07b3719f0716c5a"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/NetMirror-b24d502ccc.cs3",
-    "status": 1,
-    "version": 7,
-    "name": "NetMirror",
-    "internalName": "NetMirror",
-    "authors": [
-      "Sushan64",
-      "horis",
-      "onursanli"
-    ],
-    "description": "NetMirror — Netflix, Prime Video, Disney+/Hotstar ve diğer OTT içerikleri (çoklu dil/altyazı).",
-    "fileSize": 48321,
-    "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Sushan64/NetMirror-Extension/refs/heads/master/Netmirror/logo.jpeg",
-    "apiVersion": 1,
-    "fileHash": "sha256-b24d502ccc63e886498241d8728d14b4ef93bd6da7dde9e6146fdc6fd1daa6c2"
   }
 ]
