@@ -85,9 +85,9 @@
     "fileHash": "sha256-d81e8892d2073cfe5ed74e9e8074c5ab5d1cfda71fe0e9f7d07b3719f0716c5a"
   },
   {
-    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/FilmMakinesi-3c67eaf77f.cs3",
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/FilmMakinesi-891f72bd73.cs3",
     "status": 1,
-    "version": 7,
+    "version": 8,
     "name": "FilmMakinesi",
     "internalName": "FilmMakinesi",
     "authors": [
@@ -95,7 +95,7 @@
       "usdogu"
     ],
     "description": "Film Makinesi — en güncel HD filmler.",
-    "fileSize": 15457,
+    "fileSize": 15813,
     "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
     "language": "tr",
     "tvTypes": [
@@ -103,12 +103,12 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-3c67eaf77f70b47df2d01230ec9534267fd4bb89519386fe46ddd9c85f257b72"
+    "fileHash": "sha256-891f72bd730ad14779d982a7b3ed99f423941b6b5966946be0fb204eb928e86e"
   },
   {
-    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/HDFilmCehennemi-896d7d0cac.cs3",
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/HDFilmCehennemi-2496333a7e.cs3",
     "status": 1,
-    "version": 19,
+    "version": 20,
     "name": "HDFilmCehennemi",
     "internalName": "HDFilmCehennemi",
     "authors": [
@@ -116,7 +116,7 @@
       "keyiflerolsun"
     ],
     "description": "Türkiye'nin en hızlı hd film izleme sitesi.",
-    "fileSize": 23265,
+    "fileSize": 23591,
     "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
     "language": "tr",
     "tvTypes": [
@@ -125,6 +125,6 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-896d7d0cac87ffd25ef2ff16ff64abddf90266f1bc0ce9ea23a512de2515bddc"
+    "fileHash": "sha256-2496333a7e9823742006a317c82e5a897270f1d6d2ab44736abe8a8c30baebdd"
   }
 ]
