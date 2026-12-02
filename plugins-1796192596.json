@@ -106,9 +106,9 @@
     "fileHash": "sha256-21bcab77b648d1b3358a88ad8f979826fb4c073bc21a217047a7b654cef32e46"
   },
   {
-    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/HDFilmCehennemi-3bc703440c.cs3",
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/HDFilmCehennemi-8dcfd66695.cs3",
     "status": 1,
-    "version": 28,
+    "version": 29,
     "name": "HDFilmCehennemi",
     "internalName": "HDFilmCehennemi",
     "authors": [
@@ -116,7 +116,7 @@
       "keyiflerolsun"
     ],
     "description": "Türkiye'nin en hızlı hd film izleme sitesi.",
-    "fileSize": 26013,
+    "fileSize": 26563,
     "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
     "language": "tr",
     "tvTypes": [
@@ -125,6 +125,6 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-3bc703440cb33f611db511430737d76cda62a40bfa3e571919001439f8e2f11f"
+    "fileHash": "sha256-8dcfd666950d9e7ed44c262ae09cb1e9c9592c7e5e8dc211e0ea6e411e015f60"
   }
 ]
