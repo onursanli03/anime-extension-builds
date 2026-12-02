@@ -1,0 +1,87 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/AnimeciX.cs3",
+    "status": 1,
+    "version": 15,
+    "name": "AnimeciX",
+    "internalName": "AnimeciX",
+    "authors": [
+      "keyiflerolsun",
+      "onursanli"
+    ],
+    "description": "AnimeciX - Türkçe anime izleme platformu.",
+    "fileSize": 30439,
+    "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
+    "language": "tr",
+    "tvTypes": [
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animecix.net&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-54874a16c38ff49de6f6dbbf3ce778e6b66bb8628514f090108e0591fa134882"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/Anizium.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Anizium",
+    "internalName": "Anizium",
+    "authors": [
+      "onursanli"
+    ],
+    "description": "Anizium - 4K & Türkçe Dublaj Anime. Çoklu altyazı ve dublaj desteği.",
+    "fileSize": 50298,
+    "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://anizium.co/assets/images/favicon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8b2591604d4133fcdd1583d8dbc64a312cc2c27958e87b9a240d16cd354aa0c6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/DiziBox-5ef5d668a4.cs3",
+    "status": 1,
+    "version": 15,
+    "name": "DiziBox",
+    "internalName": "DiziBox",
+    "authors": [
+      "keyiflerolsun",
+      "onursanli"
+    ],
+    "description": "DiziBox - Yabancı dizi izle (Türkçe altyazılı/dublaj).",
+    "fileSize": 26623,
+    "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
+    "language": "tr",
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizibox.live&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-6578de804562d82fee894e4e72ca16729849a5b6c495a6f475212935f307f827"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/OpenAnime.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "OpenAnime",
+    "internalName": "OpenAnime",
+    "authors": [
+      "UmayTrade",
+      "onursanli"
+    ],
+    "description": "OpenAnime - Açık kaynak anime platformu (openani.me).",
+    "fileSize": 33242,
+    "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
+    "language": "tr",
+    "tvTypes": [
+      "Anime"
+    ],
+    "iconUrl": "https://openani.me/favicon512.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d81e8892d2073cfe5ed74e9e8074c5ab5d1cfda71fe0e9f7d07b3719f0716c5a"
+  }
+]
