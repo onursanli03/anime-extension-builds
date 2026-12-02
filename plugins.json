@@ -85,9 +85,9 @@
     "fileHash": "sha256-d81e8892d2073cfe5ed74e9e8074c5ab5d1cfda71fe0e9f7d07b3719f0716c5a"
   },
   {
-    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/FilmMakinesi-b86141bb43.cs3",
+    "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/FilmMakinesi-3c67eaf77f.cs3",
     "status": 1,
-    "version": 6,
+    "version": 7,
     "name": "FilmMakinesi",
     "internalName": "FilmMakinesi",
     "authors": [
@@ -95,15 +95,15 @@
       "usdogu"
     ],
     "description": "Film Makinesi — en güncel HD filmler.",
-    "fileSize": 15456,
+    "fileSize": 15457,
     "repositoryUrl": "https://github.com/onursanli03/anime-extension-builds",
     "language": "tr",
     "tvTypes": [
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.de&sz=%size%",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-b86141bb438d694ec59e8fd3ef01f23c4dc892a066bdd31c46d014b07c76527e"
+    "fileHash": "sha256-3c67eaf77f70b47df2d01230ec9534267fd4bb89519386fe46ddd9c85f257b72"
   },
   {
     "url": "https://raw.githubusercontent.com/onursanli03/anime-extension-builds/main/HDFilmCehennemi-a2fd786b9f.cs3",
